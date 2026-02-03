@@ -1,0 +1,20 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title>
+      Carros
+    </ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <ion-list>
+    <ion-item *ngFor="let usuarios of lista" lines="inset">
+      <ion-label>
+        <h2>{{ usuarios.fabricante }} - {{ usuarios.modelo }}</h2>
+        <p>Ano: {{ usuarios.ano }}</p>
+        <p>Detalhes: {{ usuarios.detalhes }}</p>
+        <p>Preço: R${{ usuarios.preco }}</p>
+      </ion-label>
+    </ion-item>
+  </ion-list>
+</ion-content>
